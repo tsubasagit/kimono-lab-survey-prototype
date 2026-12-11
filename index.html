@@ -14,9 +14,17 @@ h1{margin:8px 0 0;font-family:'Shippori Mincho',serif;font-size:clamp(30px,5vw,4
 .lead{font-size:17px;line-height:1.9;max-width:760px}
 .hero{width:100%;border-radius:14px;display:block}
 .cap{font-size:13px;color:#5A564E;margin-top:8px}
-.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
-.flow div{background:#fff;border-radius:10px;padding:14px;font-size:14px;line-height:1.6}
-.flow b{display:block;font-family:'Shippori Mincho',serif;font-size:18px;margin-bottom:4px}
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;margin:0;padding:0;list-style:none}
+.flow li{background:#fff;border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.flow img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.flow .tx{padding:14px 18px 18px;font-size:15px;line-height:1.6}
+.flow .no{font-size:12px;color:#8C2F39;font-weight:700;letter-spacing:.08em}
+.flow b{display:block;font-family:'Shippori Mincho',serif;font-size:21px;margin:2px 0 4px}
+.qr{display:flex;flex-wrap:wrap;gap:28px;align-items:center;background:#fff;border:1px solid #D9D4C8;border-radius:14px;padding:24px}
+.qr img{width:200px;height:200px;display:block}
+.qr .qt{flex:1;min-width:260px;display:flex;flex-direction:column;gap:10px;font-size:15px;line-height:1.8}
+.qr .qt b{font-family:'Shippori Mincho',serif;font-size:22px}
+.qr a{color:#1F3F66}
 h2{font-family:'Shippori Mincho',serif;font-size:26px;margin:0}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
 .grid a{display:flex;flex-direction:column;gap:6px;background:#fff;border:1px solid #D9D4C8;border-radius:12px;padding:20px;color:#1A1A1A;text-decoration:none}
@@ -40,13 +48,25 @@ h2{font-family:'Shippori Mincho',serif;font-size:26px;margin:0}
   </figure>
   <section style="display:flex;flex-direction:column;gap:16px">
     <h2>一枚の旅</h2>
-    <div class="flow">
-      <div><b>お預かり</b>買取で着物を受け取る</div>
-      <div><b>鑑定・仕分け</b>素材と状態を記録し、タグを付ける</div>
-      <div><b>出会う</b>タグのQRで生地の来歴を知る</div>
-      <div><b>声を聞く</b>たたみ台で3問</div>
-      <div><b>つくる</b>作品の写真がLINEで届く</div>
-      <div><b>次へつなぐ</b>売場・作り手・買取のお客様へ返す</div>
+    <ol class="flow">
+      <li><img src="images/journey-1.jpg" alt="買取のお客様から、正絹の着物をお預かりする（イメージ）" loading="lazy"><div class="tx"><span class="no">01</span><b>お預かり</b>買取で着物を受け取る</div></li>
+      <li><img src="images/journey-2.jpg" alt="素材と状態を記録し、タグを付けている（イメージ）" loading="lazy"><div class="tx"><span class="no">02</span><b>鑑定・仕分け</b>素材と状態を記録し、タグを付ける</div></li>
+      <li><img src="images/journey-3.jpg" alt="来店されたお客様が、タグのQRから生地のもとの姿をスマホで見ている（イメージ）" loading="lazy"><div class="tx"><span class="no">03</span><b>出会う</b>タグのQRで生地の来歴を知る</div></li>
+      <li><img src="images/journey-4.jpg" alt="お会計で生地をたたむ間に、お客様がタブレットの柄のボタンを選んでいる（イメージ）" loading="lazy"><div class="tx"><span class="no">04</span><b>声を聞く</b>たたみ台で3問</div></li>
+      <li><img src="images/journey-5.jpg" alt="生地をバッグに仕立て、仕上がりの写真をスマホで送る（イメージ）" loading="lazy"><div class="tx"><span class="no">05</span><b>つくる</b>作品の写真がLINEで届く</div></li>
+      <li><img src="images/journey-6.jpg" alt="着物を手放したお客様が、自宅でバッグに生まれ変わった写真を見ている（イメージ）" loading="lazy"><div class="tx"><span class="no">06</span><b>次へつなぐ</b>売場・作り手・買取のお客様へ返す</div></li>
+    </ol>
+    <p class="cap" style="margin:0">イラストは生成画像です。人物・品物は実在しません。</p>
+  </section>
+  <section style="display:flex;flex-direction:column;gap:16px">
+    <h2>たたみ台のタブレットを試す</h2>
+    <div class="qr">
+      <img src="images/qr-tablet.svg" alt="たたみ台のタブレット画面を開くQRコード">
+      <div class="qt">
+        <b>読み取ると、3問の画面が開きます。</b>
+        <span>タブレットやスマホのカメラで読み取ってください。押して進めると、最後の「ありがとうございました」まで体験できます。回答はどこにも送られません。</span>
+        <span>印刷用：<a href="images/qr-tablet.png" download>PNG</a>　<a href="images/qr-tablet.svg" download>SVG</a>　／　直接開く：<a href="screens/tablet.html">screens/tablet.html</a></span>
+      </div>
     </div>
   </section>
   <section style="display:flex;flex-direction:column;gap:16px">
