@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>たたみ台のタブレット 3問</title>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#E9E5DC;display:flex;flex-direction:column;align-items:center;gap:16px;padding:24px 12px;font-family:'Noto Sans JP',sans-serif}
+.back{align-self:flex-start;font-size:14px;color:#1F3F66}
+.frame{box-shadow:0 2px 24px rgba(0,0,0,.12);border-radius:12px;max-width:100%}
+button{font-family:inherit;cursor:pointer}
+.app{width:1024px;height:768px;box-sizing:border-box;background:#F6F4EF;color:#1A1A1A;display:flex;flex-direction:column}
+.top{display:flex;align-items:center;justify-content:space-between;padding:20px 40px;border-bottom:1px solid #D9D4C8}
+.brand{font-family:'Shippori Mincho',serif;font-size:24px;font-weight:700;letter-spacing:.08em}
+.pill{font-size:16px;background:#fff;border:1px solid #D9D4C8;border-radius:999px;padding:8px 18px}
+.pill.dark{background:#1F3F66;color:#fff;border:none;font-weight:700}
+.q{flex-grow:1;display:flex;flex-direction:column;padding:32px 40px 0;gap:24px}
+.step{display:flex;align-items:baseline;gap:20px}
+.step b{font-size:18px;color:#1F3F66}.step span{font-size:16px;color:#5A564E}
+h1{margin:0;font-family:'Shippori Mincho',serif;font-size:44px;line-height:1.3}
+.sub{font-size:20px;color:#5A564E}
+.opts{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-top:8px}
+.opt{display:flex;flex-direction:column;gap:14px;padding:12px 12px 18px;border-radius:14px;border:4px solid #D9D4C8;background:#fff;color:#1A1A1A}
+.opt[aria-pressed="true"]{border-color:#1F3F66}
+.sw{height:150px;border-radius:8px}
+.lb{font-size:22px;font-weight:700;line-height:1.35;min-height:60px;display:flex;align-items:center;justify-content:center}
+.foot{display:flex;justify-content:space-between;align-items:center;padding:24px 40px 32px}
+.ghost{font-size:20px;padding:16px 28px;border-radius:12px;border:2px solid #1A1A1A;background:transparent;color:#1A1A1A}
+.next{font-size:24px;font-weight:700;padding:18px 56px;border-radius:12px;border:none;background:#1A1A1A;color:#fff}
+.note{font-size:14px;line-height:1.6;color:#5A564E;flex:1;text-align:center;padding:0 24px}
+.done{flex-grow:1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;padding:40px}
+.done .l{display:flex;flex-direction:column;gap:20px;justify-content:center}
+.card{background:#fff;border:1px solid #D9D4C8;border-radius:16px;padding:32px;display:flex;flex-direction:column;gap:20px}
+.row{display:flex;flex-direction:column;gap:6px;border-bottom:1px solid #E6E2D8;padding-bottom:18px;font-size:20px}
+.row:last-child{border:none;padding:0}
+.row b{font-size:30px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<a class="back" href="../index.html">← 一覧へ</a>
+<div class="frame">
+<div class="app">
+  <div class="top">
+    <div class="brand">KIMONO Lab.　お客様の声</div>
+    <div style="display:flex;gap:12px"><div class="pill">会員証 読み取り済み</div><div class="pill dark">4回目のご来場</div></div>
+  </div>
+  <div id="q" class="q">
+    <div class="step"><b id="stepLabel"></b><span id="restLabel"></span></div>
+    <h1 id="title"></h1>
+    <div class="sub" id="sub"></div>
+    <div class="opts" id="opts"></div>
+  </div>
+  <div id="foot" class="foot">
+    <button class="ghost" id="back">もどる</button>
+    <div class="note">金額・来場回数・ご来場のきっかけは、<br>会員証と会計から自動で記録します</div>
+    <button class="next" id="next">次へ</button>
+  </div>
+  <div id="done" class="done" hidden>
+    <div class="l">
+      <h1 style="font-size:46px;line-height:1.35">ありがとう<br>ございました。</h1>
+      <div style="font-size:22px;line-height:1.7">次回使える<b>300円クーポン</b>を、<br>LINEにお届けしました。</div>
+      <div style="font-size:18px;line-height:1.7;color:#5A564E">作品ができたら、LINEで写真を送ってください。<br>売場の展示コーナーでご紹介します。</div>
+      <button class="ghost" id="reset" style="align-self:flex-start;margin-top:12px">次のお客様へ</button>
+    </div>
+    <div class="card">
+      <div style="font-size:18px;font-weight:700;color:#1F3F66">皆さまの声で、売場が変わっています</div>
+      <div class="row"><div>「正絹の着物生地が欲しい」<b>52%</b></div><div style="font-weight:700">→ 正絹のコーナーをつくりました</div></div>
+      <div class="row"><div>「帯や帯締めが欲しい」<b>44%</b></div><div style="font-weight:700">→ 帯の入荷を増やしました</div></div>
+      <div class="row"><div>「リメイクのワークショップ」<b>70%</b></div><div style="font-weight:700">→ [開催日 未定] に開きます</div></div>
+    </div>
+  </div>
+</div>
+</div>
+<script>
+const sw={silk:'repeating-linear-gradient(45deg,#8C2F39 0 14px,#A8434C 14px 28px)',obi:'repeating-linear-gradient(90deg,#B8923A 0 10px,#1A1A1A 10px 14px,#D8B866 14px 30px)',antique:'radial-gradient(circle at 12px 12px,#E8DCC0 5px,transparent 6px) 0 0/28px 28px,#3D5A4C',hagire:'conic-gradient(#1F3F66 25%,#C9A24B 0 50%,#8C2F39 0 75%,#E8E2D2 0) 0 0/56px 56px',haori:'repeating-linear-gradient(0deg,#2B2B2B 0 18px,#474747 18px 20px)',plain:'repeating-linear-gradient(135deg,#E6E2D8 0 12px,#F1EEE6 12px 24px)',blue:'repeating-linear-gradient(60deg,#1F3F66 0 16px,#35608F 16px 32px)',green:'radial-gradient(circle at 14px 14px,#F1EEE6 4px,transparent 5px) 0 0/28px 28px,#5B7B4A'};
+const qs=[
+ {title:'今日の一枚は、何に使いますか？',sub:'あてはまるものを、いくつでも。',opts:[['洋服のリメイク',sw.silk],['バッグ・小物',sw.hagire],['インテリア',sw.green],['人形・つまみ細工',sw.antique],['まだ決めていない',sw.plain]]},
+ {title:'次に来たとき、あったら嬉しいものは？',sub:'あてはまるものを、いくつでも。',opts:[['正絹の着物生地',sw.silk],['帯・帯締め',sw.obi],['アンティーク',sw.antique],['古布・はぎれ',sw.hagire],['羽織・コート',sw.haori]]},
+ {title:'今日のKIMONO Lab.は、いかがでしたか？',sub:'ひとこと頂けたら、スタッフが書きとめます。',opts:[['大変満足',sw.silk],['満足',sw.blue],['まあまあ',sw.green],['いまいち',sw.haori],['残念だった',sw.plain]]}
+];
+let step=0,ans={};
+const $=id=>document.getElementById(id);
+function render(){
+  const done=step>=3;
+  $('q').hidden=done;$('foot').hidden=done;$('done').hidden=!done;
+  if(done)return;
+  const q=qs[step];ans[step]=ans[step]||{};
+  $('stepLabel').textContent='質問 '+(step+1)+' / 3';
+  $('restLabel').textContent=step===2?'これで最後です':'あと '+(2-step)+' 問';
+  $('title').textContent=q.title;$('sub').textContent=q.sub;
+  const box=$('opts');box.innerHTML='';
+  q.opts.forEach((o,i)=>{
+    const b=document.createElement('button');b.className='opt';b.setAttribute('aria-pressed',ans[step][i]?'true':'false');
+    const s=document.createElement('div');s.className='sw';s.style.background=o[1];s.setAttribute('aria-hidden','true');
+    const l=document.createElement('div');l.className='lb';l.textContent=o[0];
+    b.append(s,l);b.onclick=()=>{ans[step][i]=!ans[step][i];render();};box.append(b);
+  });
+}
+$('next').onclick=()=>{step++;render();};
+$('back').onclick=()=>{step=Math.max(0,step-1);render();};
+$('reset').onclick=()=>{step=0;ans={};render();};
+render();
+</script>
+<script>(function(){var c=document.querySelector(".frame").firstElementChild,w=c.offsetWidth;function fit(){c.style.zoom=Math.min(1,(window.innerWidth-24)/w);}fit();window.addEventListener("resize",fit);})();</script>
+</body>
+</html>

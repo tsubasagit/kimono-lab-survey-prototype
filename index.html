@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>KIMONO Lab. お客様の声 画面見本</title>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F6F4EF;color:#1A1A1A;font-family:'Noto Sans JP',sans-serif}
+.wrap{max-width:1120px;margin:0 auto;padding:48px 24px 80px;display:flex;flex-direction:column;gap:40px}
+.eyebrow{font-size:14px;letter-spacing:.1em;color:#5A564E}
+h1{margin:8px 0 0;font-family:'Shippori Mincho',serif;font-size:clamp(30px,5vw,48px);line-height:1.35}
+.lead{font-size:17px;line-height:1.9;max-width:760px}
+.hero{width:100%;border-radius:14px;display:block}
+.cap{font-size:13px;color:#5A564E;margin-top:8px}
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.flow div{background:#fff;border-radius:10px;padding:14px;font-size:14px;line-height:1.6}
+.flow b{display:block;font-family:'Shippori Mincho',serif;font-size:18px;margin-bottom:4px}
+h2{font-family:'Shippori Mincho',serif;font-size:26px;margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.grid a{display:flex;flex-direction:column;gap:6px;background:#fff;border:1px solid #D9D4C8;border-radius:12px;padding:20px;color:#1A1A1A;text-decoration:none}
+.grid a:hover{border-color:#1F3F66}
+.grid .n{font-size:13px;color:#1F3F66;font-weight:700}
+.grid .t{font-size:19px;font-weight:700}
+.grid .d{font-size:14px;line-height:1.7;color:#5A564E}
+.foot{font-size:13px;line-height:1.8;color:#5A564E;border-top:1px solid #D9D4C8;padding-top:20px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">きものリサイクル 忠右衛門 × KIMONO Lab.　試作</div>
+    <h1>アンケートを、一枚の着物の<br>旅の途中に置く。</h1>
+  </header>
+  <p class="lead">紙のアンケートを、お会計で着物をたたむ間にスタッフがタブレットで聞き取る3問に置きかえます。来場回数や金額は会員証と会計から自動で記録し、集まった声は売場の掲示・作品ギャラリー・買取のお客様への「その後」のお便り・従業員の画面に返します。</p>
+  <figure style="margin:0">
+    <img class="hero" src="images/scene.png" alt="お会計の台で、スタッフが着物の生地をたたみながら、タブレットでお客様の声を聞き取っている様子（イメージ）">
+    <figcaption class="cap">イメージ画像（生成）。人物・店内は実在しません。</figcaption>
+  </figure>
+  <section style="display:flex;flex-direction:column;gap:16px">
+    <h2>一枚の旅</h2>
+    <div class="flow">
+      <div><b>お預かり</b>買取で着物を受け取る</div>
+      <div><b>鑑定・仕分け</b>素材と状態を記録し、タグを付ける</div>
+      <div><b>出会う</b>タグのQRで生地の来歴を知る</div>
+      <div><b>声を聞く</b>たたみ台で3問</div>
+      <div><b>つくる</b>作品の写真がLINEで届く</div>
+      <div><b>次へつなぐ</b>売場・作り手・買取のお客様へ返す</div>
+    </div>
+  </section>
+  <section style="display:flex;flex-direction:column;gap:16px">
+    <h2>画面見本</h2>
+    <div class="grid">
+      <a href="screens/tablet.html"><span class="n">1　スタッフ・お客様</span><span class="t">たたみ台のタブレット（3問）</span><span class="d">実際に押して進められます。柄の見本つきの大きなボタン、1画面1問。</span></a>
+      <a href="screens/tag-story.html"><span class="n">2　お客様（スマホ）</span><span class="t">タグのQR「この生地の来歴」</span><span class="d">素材・もとの姿・年代・状態と、お預かりからラボまでの道のり。</span></a>
+      <a href="screens/gallery.html"><span class="n">3　お客様（LINE）</span><span class="t">作品ギャラリー</span><span class="d">作品と、そのもとの着物を並べて見せる。写真の送り口も。</span></a>
+      <a href="screens/letter.html"><span class="n">4　買取のお客様（LINE）</span><span class="t">「その後」のお便り</span><span class="d">お預かりした着物が何になったか。希望した方にだけ届く。</span></a>
+      <a href="screens/voice-board.html"><span class="n">5　売場</span><span class="t">掲示「前回の皆さまの声」</span><span class="d">声と、それを受けて変えたことを並べる（A4横）。</span></a>
+      <a href="screens/staff.html"><span class="n">6　従業員</span><span class="t">社内システムのトップ「今日の声」</span><span class="d">回答率、お客様のひとこと、扱った品のその後、次に試すこと。</span></a>
+    </div>
+  </section>
+  <p class="foot">画面はすべて見本です。品物・作品・ニックネームは架空で、［　］は未定の項目です。割合はKIMONO Lab.の紙アンケート（2025年2月〜2026年12月・21回・979人）の集計によります。</p>
+</div>
+</body>
+</html>
